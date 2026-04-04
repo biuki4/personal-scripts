@@ -17,6 +17,10 @@ function main(config) {
     "马来西亚", "MY", "Malaysia", "Kuala Lumpur", "吉隆坡",
     "巴基斯坦", "PK", "Pakistan",
     "越南", "VN", "Vietnam", "Ho Chi Minh", "Hanoi", "胡志明", "河内",
+    "菲律宾",
+    "老挝", 
+    "缅甸", 
+    "泰国", 
     
     // 欧洲/美洲/中东
     "土耳其", "TR", "Turkey", "Istanbul", "伊斯坦布尔",
@@ -26,7 +30,9 @@ function main(config) {
     "英国", "UK", "Great Britain", "United Kingdom", "London", "伦敦",
     "阿根廷", "AR", "Argentina", "Buenos Aires",
     "墨西哥", "MX", "Mexico",
-    "迪拜", "Dubai", "UAE", "阿联酋" // 移除了容易误伤的 "AE"
+    "迪拜", "Dubai", "UAE", "阿联酋", // 移除了容易误伤的 "AE"
+    "智利", 
+    "巴西", 
   ];
 
   // 1. 过滤 proxies
